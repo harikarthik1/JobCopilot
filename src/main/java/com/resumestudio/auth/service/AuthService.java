@@ -39,10 +39,6 @@ public class AuthService {
                 .fullName(request.fullName().trim())
                 .email(normalizedEmail)
                 .passwordHash(passwordEncoder.encode(request.password()))
-                .phone(request.phone())
-                .location(request.location())
-                .linkedinUrl(request.linkedinUrl())
-                .githubUrl(request.githubUrl())
                 .build();
 
         User saved = userRepository.save(user);
